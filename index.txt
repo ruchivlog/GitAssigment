@@ -1,0 +1,40 @@
+
+   
+   Q1: What is Java?
+A: Java is a high-level, object-oriented, platform-independent programming language.
+   
+   
+   Q3: What are the main features of Java?
+A: Platform independent, object-oriented, secure, robust, multithreaded, and portable.
+   
+   
+   
+   Q3: What are the main features of Java?
+A: Platform independent, object-oriented, secure, robust, multithreaded, and portable.
+
+Q4: What is JVM?
+A: JVM (Java Virtual Machine) is responsible for running Java bytecode on any machine.
+
+Q5: What is JDK?
+A: JDK (Java Development Kit) is a complete package that includes JRE, compiler, and tools to develop Java programs.
+
+Q6: What is JRE?
+A: JRE (Java Runtime Environment) provides libraries and JVM to run Java programs.
+
+Q7: What is a class in Java?
+A: A class is a blueprint to create objects.
+
+Q8: What is an object in Java?
+A: An object is an instance of a class.
+
+Q9: What is inheritance in Java?
+A: Inheritance allows one class to acquire properties and methods of another class.
+
+Q10: What is encapsulation?
+A: Encapsulation means wrapping data and methods into a single unit (class) and restricting access using access modifiers.
+
+Q11: What is polymorphism?
+A: Polymorphism means one method having multiple forms (method overloading and overriding).
+
+Q12: What is abstraction?
+A: Abstraction means hiding implementation details and showing only essential features (using abstract class and interface).
